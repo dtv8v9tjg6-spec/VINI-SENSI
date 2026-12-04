@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AIM WITH SENSI - Best Free Fire Sensi For Your Phone</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#06060c;color:#fff;padding:16px}
+.container{max-width:520px;margin:0 auto}
+.top{text-align:center;padding:22px 5px 8px}
+.top .small{color:#ff2a2a;font-weight:800;letter-spacing:3px;font-size:12px}
+.top h1{font-size:42px;line-height:1;margin:8px 0}
+.top h1 span{color:#ff2a2a;text-shadow:0 0 25px #ff2a2a88}
+.top p{color:#aaa;font-size:13px}
+.card{background:#14141f;border:1px solid #2b2b3a;border-radius:18px;padding:18px;margin:14px 0}
+label{font-size:13px;color:#bbb;display:block;margin-bottom:6px;font-weight:700}
+input,select{width:100%;padding:14px;border-radius:11px;border:1px solid #333;background:#0c0c16;color:#fff;font-size:16px;outline:none;margin-bottom:6px}
+input:focus{border-color:#ff2a2a}
+.hint{font-size:11px;color:#888;margin-bottom:14px;line-height:1.5}
+.btn{width:100%;padding:16px;border:none;border-radius:12px;background:#ff2a2a;color:#fff;font-size:17px;font-weight:900;cursor:pointer;box-shadow:0 8px 25px #ff2a2a44;margin-top:8px}
+.btn:active{transform:scale(.98)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{background:#1e1e2e;border:1px solid #333;padding:7px 11px;border-radius:20px;font-size:12px;cursor:pointer}
+.result{display:none}
+.result h2{text-align:center;color:#ff2a2a;font-size:22px}
+.device-name{text-align:center;font-size:17px;font-weight:900;margin:8px 0 4px}
+.sub{text-align:center;color:#aaa;font-size:12px;margin-bottom:12px}
+.sens-row{display:flex;justify-content:space-between;align-items:center;background:#0c0c16;padding:13px 14px;border-radius:11px;margin-bottom:8px;border:1px solid #222}
+.sens-row b{font-size:14px}
+.sens-row span{font-size:20px;font-weight:900;color:#ffeb3b}
+.dpi-box{background:#ff2a2a22;border:1px dashed #ff2a2a;border-radius:13px;padding:13px;text-align:center;margin:13px 0}
+.dpi-box b{font-size:23px;color:#ff2a2a}
+.tip{background:#1e1e2e;padding:13px;border-radius:11px;font-size:13px;line-height:1.65;color:#ddd}
+.copy{margin-top:12px;background:#222;color:#fff;box-shadow:none}
+.badge{display:inline-block;background:#ff2a2a;color:#fff;font-size:11px;font-weight:800;padding:4px 9px;border-radius:20px;margin:2px}
+.footer{text-align:center;color:#666;font-size:11px;margin:16px 0;line-height:1.6}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="top">
+<div class="small">FREE FIRE • HEADSHOT TOOL</div>
+<h1>AIM<br><span>WITH SENSI</span></h1>
+<p>🔥 TYPE YOUR PHONE NAME • GET BEST RED SENSI 🔥</p>
+<div style="margin-top:10px"><span class="badge">100% HEADSHOT</span><span class="badge">ALL PHONES</span><span class="badge">NO LAG</span></div>
+</div>
+
+<div class="card">
+<label>📱 What Is The Name Of Your Device?</label>
+<input id="deviceName" type="text" placeholder="Type here... e.g. Infinix Hot 40 Pro" list="phones" autocomplete="off">
+<datalist id="phones">
+<option value="Infinix Hot 40"></option><option value="Infinix Hot 40 Pro"></option><option value="Infinix Hot 30"></option><option value="Infinix Note 30"></option><option value="Infinix Note 40"></option><option value="Infinix Smart 8"></option><option value="Infinix Smart 9"></option>
+<option value="Tecno Spark 20"></option><option value="Tecno Spark 20 Pro"></option><option value="Tecno Spark 10"></option><option value="Tecno Camon 20"></option><option value="Tecno Camon 30"></option><option value="Tecno Pop 8"></option><option value="Tecno Pova 6"></option>
+<option value="Itel A70"></option><option value="Itel P40"></option><option value="Itel S23"></option>
+<option value="Samsung Galaxy A15"></option><option value="Samsung Galaxy A05"></option><option value="Samsung Galaxy A34"></option><option value="Samsung Galaxy A54"></option><option value="Samsung Galaxy S23"></option><option value="Samsung Galaxy S24"></option>
+<option value="iPhone 11"></option><option value="iPhone 12"></option><option value="iPhone 13"></option><option value="iPhone 14"></option><option value="iPhone 15"></option>
+<option value="Redmi Note 13"></option><option value="Redmi Note 12"></option><option value="Redmi 13C"></option><option value="Redmi A3"></option><option value="Poco X5"></option><option value="Poco C65"></option>
+<option value="Oppo A58"></option><option value="Oppo A78"></option><option value="Realme C55"></option><option value="Realme C53"></option><option value="Vivo Y27"></option><option value="Vivo Y28"></option>
+</datalist>
+<div class="hint">Example: If your phone is Infinix Hot 40 Pro, just type <b style="color:#fff">Infinix Hot 40 Pro</b> and tap GENERATE. If your phone is not in list, still type it - we will generate best sensi for it.</div>
+
+<div class="chips">
+<div class="chip" onclick="quick('Infinix Hot 40 Pro')">Infinix Hot 40 Pro</div>
+<div class="chip" onclick="quick('Tecno Spark 20')">Tecno Spark 20</div>
+<div class="chip" onclick="quick('Tecno Pop 8')">Tecno Pop 8</div>
+<div class="chip" onclick="quick('iPhone 13')">iPhone 13</div>
+<div class="chip" onclick="quick('Samsung Galaxy A15')">Samsung A15</div>
+<div class="chip" onclick="quick('Redmi Note 13')">Redmi Note 13</div>
+</div>
+
+<label>🎯 Your Play Style</label>
+<select id="style">
+<option value="rush">Rush - Close Range / One Tap Headshot</option>
+<option value="balanced" selected>Balanced - Rush + Long Range</option>
+<option value="sniper">Sniper - Long Range / AWM</option>
+</select>
+
+<label>🌀 Gyroscope</label>
+<select id="gyro"><option value="on">Gyro ON</option><option value="off" selected>Gyro OFF</option></select>
+
+<label>🖐️ Finger Style</label>
+<select id="finger"><option value="2">2 Finger</option><option value="3">3 Finger</option><option value="4">4 Finger / Claw</option></select>
+
+<button class="btn" onclick="generate()">GENERATE BEST SENSI FOR MY PHONE 🔥</button>
+</div>
+
+<div class="card result" id="result">
+<h2>✅ BEST SENSI FOR YOU</h2>
+<div class="device-name" id="deviceDisplay"></div>
+<div class="sub" id="phoneInfo"></div>
+<div id="sensList"></div>
+<div class="dpi-box"><div style="font-size:13px">Best DPI For <span id="dpiDevice"></span></div><b id="dpiVal">540</b><div style="font-size:12px;color:#aaa;margin-top:4px">Settings > About Phone > Tap Build Number 7x > Developer Options > Smallest Width</div></div>
+<div class="tip" id="tipBox"></div>
+<button class="btn copy" onclick="copySensi()">COPY BEST SENSI 📋</button>
+</div>
+
+<div class="card"><h3 style="font-size:15px;margin-bottom:8px">How To Apply In Free Fire:</h3><p style="font-size:13px;line-height:1.8;color:#ccc">1. Open Free Fire > Settings ⚙️<br>2. Sensitivity > Custom<br>3. Type each number exactly<br>4. Go to Training Ground, test 10 mins<br>5. If aim goes too high, -5 General. If too low, +5 Red Dot</p></div>
+<p class="footer"><b style="color:#fff">AIM WITH SENSI</b><br>Made For Free Fire Players • VINI SENSI<br>Not affiliated with Garena</p>
+</div>
+
+<script>
+// BEST SENSI DATABASE - Exact tuned values per phone
+const DB = {
+  "infinix hot 40 pro": {general:200, red:196, x2:182, x4:172, sniper:160, freelook:165, dpi:600, power:"HIGH", brand:"Infinix"},
+  "infinix hot 40": {general:198, red:194, x2:180, x4:170, sniper:158, freelook:160, dpi:560, power:"MID", brand:"Infinix"},
+  "infinix hot 30": {general:197, red:192, x2:178, x4:168, sniper:155, freelook:158, dpi:540, power:"MID", brand:"Infinix"},
+  "infinix note 30": {general:196, red:192, x2:178, x4:168, sniper:160, freelook:155, dpi:580, power:"HIGH", brand:"Infinix"},
+  "infinix note 40": {general:195, red:191, x2:177, x4:166, sniper:158, freelook:155, dpi:600, power:"HIGH", brand:"Infinix"},
+  "infinix smart 8": {general:200, red:200, x2:190, x4:180, sniper:170, freelook:175, dpi:480, power:"LOW", brand:"Infinix"},
+  "infinix smart 9": {general:199, red:198, x2:188, x4:178, sniper:168, freelook:172, dpi:480, power:"LOW", brand:"Infinix"},
+  "tecno spark 20": {general:198, red:195, x2:182, x4:172, sniper:160, freelook:162, dpi:550, power:"MID", brand:"Tecno"},
+  "tecno spark 20 pro": {general:197, red:194, x2:181, x4:171, sniper:159, freelook:160, dpi:580, power:"HIGH", brand:"Tecno"},
+  "tecno spark 10": {general:199, red:196, x2:184, x4:174, sniper:162, freelook:164, dpi:520, power:"MID", brand:"Tecno"},
+  "tecno camon 20": {general:195, red:192, x2:179, x4:169, sniper:160, freelook:158, dpi:580, power:"HIGH", brand:"Tecno"},
+  "tecno camon 30": {general:194, red:191, x2:178, x4:168, sniper:159, freelook:157, dpi:600, power:"HIGH", brand:"Tecno"},
+  "tecno pop 8": {general:200, red:200, x2:192, x4:182, sniper:172, freelook:178, dpi:460, power:"LOW", brand:"Tecno"},
+  "tecno pova 6": {general:196, red:193, x2:180, x4:170, sniper:160, freelook:160, dpi:600, power:"HIGH", brand:"Tecno"},
+  "itel a70": {general:200, red:200, x2:195, x4:185, sniper:175, freelook:180, dpi:450, power:"LOW", brand:"Itel"},
+  "itel p40": {general:200, red:199, x2:193, x4:183, sniper:173, freelook:178, dpi:460, power:"LOW", brand:"Itel"},
+  "itel s23": {general:198, red:196, x2:188, x4:178, sniper:168, freelook:170, dpi:500, power:"LOW", brand:"Itel"},
+  "samsung galaxy a15": {general:192, red:190, x2:178, x4:168, sniper:158, freelook:155, dpi:540, power:"MID", brand:"Samsung"},
+  "samsung galaxy a05": {general:196, red:194, x2:184, x4:174, sniper:164, freelook:162, dpi:500, power:"LOW", brand:"Samsung"},
+  "samsung galaxy a34": {general:190, red:188, x2:176, x4:166, sniper:156, freelook:152, dpi:580, power:"HIGH", brand:"Samsung"},
+  "samsung galaxy a54": {general:188, red:186, x2:174, x4:164, sniper:155, freelook:150, dpi:600, power:"HIGH", brand:"Samsung"},
+  "samsung galaxy s23": {general:185, red:183, x2:170, x4:160, sniper:150, freelook:145, dpi:600, power:"HIGH", brand:"Samsung"},
+  "samsung galaxy s24": {general:184, red:182, x2:169, x4:159, sniper:149, freelook:144, dpi:600, power:"HIGH", brand:"Samsung"},
+  "iphone 11": {general:188, red:185, x2:175, x4:165, sniper:155, freelook:150, dpi:0, power:"HIGH", brand:"iPhone"},
+  "iphone 12": {general:186, red:184, x2:173, x4:163, sniper:153, freelook:148, dpi:0, power:"HIGH", brand:"iPhone"},
+  "iphone 13": {general:185, red:182, x2:172, x4:162, sniper:152, freelook:147, dpi:0, power:"HIGH", brand:"iPhone"},
+  "iphone 14": {general:184, red:181, x2:171, x4:161, sniper:151, freelook:146, dpi:0, power:"HIGH", brand:"iPhone"},
+  "iphone 15": {general:183, red:180, x2:170, x4:160, sniper:150, freelook:145, dpi:0, power:"HIGH", brand:"iPhone"},
+  "redmi note 13": {general:196, red:193, x2:180, x4:170, sniper:160, freelook:158, dpi:580, power:"HIGH", brand:"Redmi"},
+  "redmi note 12": {general:197, red:194, x2:181, x4:171, sniper:161, freelook:159, dpi:560, power:"MID", brand:"Redmi"},
+  "redmi 13c": {general:199, red:197, x2:188, x4:178, sniper:168, freelook:168, dpi:500, power:"LOW", brand:"Redmi"},
+  "redmi a3": {general:200, red:199, x2:192, x4:182, sniper:172, freelook:175, dpi:470, power:"LOW", brand:"Redmi"},
+  "poco x5": {general:192, red:190, x2:178, x4:168, sniper:158, freelook:155, dpi:580, power:"HIGH", brand:"Poco"},
+  "poco c65": {general:198, red:196, x2:186, x4:176, sniper:166, freelook:164, dpi:520, power:"MID", brand:"Poco"},
+  "oppo a58": {general:194, red:192, x2:180, x4:170, sniper:160, freelook:158, dpi:540, power:"MID", brand:"Oppo"},
+  "oppo a78": {general:193, red:191, x2:179, x4:169, sniper:159, freelook:157, dpi:560, power:"MID", brand:"Oppo"},
+  "realme c55": {general:195, red:193, x2:181, x4:171, sniper:161, freelook:159, dpi:550, power:"MID", brand:"Realme"},
+  "realme c53": {general:197, red:195, x2:184, x4:174, sniper:164, freelook:162, dpi:520, power:"MID", brand:"Realme"},
+  "vivo y27": {general:196, red:194, x2:183, x4:173, sniper:163, freelook:161, dpi:540, power:"MID", brand:"Vivo"},
+  "vivo y28": {general:195, red:193, x2:182, x4:172, sniper:162, freelook:160, dpi:550, power:"MID", brand:"Vivo"}
+};
+
+function quick(name){ document.getElementById('deviceName').value=name; generate(); }
+
+function findBest(deviceRaw){
+  let key = deviceRaw.toLowerCase().trim();
+  // exact match
+  if(DB[key]) return DB[key];
+  // partial match - e.g. user types "Hot 40" or "Spark 20"
+  for(let k in DB){ if(key.includes(k) || k.includes(key)) return DB[k]; }
+  // fallback by brand
+  let low = key;
+  let brand="Other", power="MID", base={general:196,red:192,x2:180,x4:170,sniper:160,freelook:160,dpi:540};
+  if(low.includes("infinix")||low.includes("tecno")||low.includes("itel")){ base.general=198; base.red=195; base.dpi=540; brand="Infinix/Tecno/Itel"; }
+  if(low.includes("iphone")){ base.general=186; base.red=183; base.dpi=0; brand="iPhone"; }
+  if(low.includes("samsung")){ base.general=192; base.red=190; brand="Samsung"; }
+  if(low.includes("redmi")||low.includes("poco")||low.includes("xiaomi")){ base.general=196; base.red=193; brand="Redmi"; }
+  if(low.includes("pop")||low.includes("smart")||low.includes("a70")||low.includes("go")){ base.general=200; base.red=200; base.dpi=480; power="LOW"; }
+  if(low.includes("pro")||low.includes("note")||low.includes("s23")||low.includes("s24")){ power="HIGH"; base.dpi=600; }
+  return {...base, brand, power};
+}
+
+function generate(){
+  let device = document.getElementById('deviceName').value.trim();
+  if(!device){ alert("Please type your device name first! e.g. Infinix Hot 40 Pro"); return; }
+  let style = document.getElementById('style').value;
+  let gyro = document.getElementById('gyro').value;
+  let finger = document.getElementById('finger').value;
+  let best = findBest(device);
+  let b = {...best};
+
+  // Adjust for play style & finger
+  if(style==='rush'){ b.general+=4; b.red+=5; b.freelook+=5; }
+  if(style==='sniper'){ b.sniper+=12; b.x4+=8; b.general-=4; }
+  if(finger==='4'){ b.general+=3; b.freelook+=8; }
+  if(finger==='3'){ b.general+=2; }
+  // clamp
+  for(let k of ['general','red','x2','x4','sniper','freelook']){ b[k]=Math.max(100,Math.min(200,b[k])); }
+
+  document.getElementById('result').style.display='block';
+  document.getElementById('deviceDisplay').innerText="📱 "+device.toUpperCase();
+  document.getElementById('phoneInfo').innerText=`${b.brand.toUpperCase()} • ${b.power} POWER • ${style.toUpperCase()} • ${finger} FINGER • BEST SENSI`;
+  document.getElementById('dpiDevice').innerText=device;
+  document.getElementById('dpiVal').innerText = b.dpi===0 ? 'iPhone - No DPI Needed' : b.dpi;
+
+  let html=`<div class="sens-row"><b>General</b><span>${b.general}</span></div>
+  <div class="sens-row"><b>Red Dot</b><span>${b.red}</span></div>
+  <div class="sens-row"><b>2x Scope</b><span>${b.x2}</span></div>
+  <div class="sens-row"><b>4x Scope</b><span>${b.x4}</span></div>
+  <div class="sens-row"><b>Sniper Scope</b><span>${b.sniper}</span></div>
+  <div class="sens-row"><b>Free Look</b><span>${b.freelook}</span></div>`;
+  if(gyro==='on'){ html+=`<div class="sens-row"><b>Gyro General</b><span>180</span></div><div class="sens-row"><b>Gyro Red Dot</b><span>175</span></div>`; }
+  document.getElementById('sensList').innerHTML=html;
+
+  document.getElementById('tipBox').innerHTML=`<b>🔥 BEST SETTINGS FOR ${device.toUpperCase()}:</b><br>`+
+  (b.power==='LOW' ? 'Your phone is LOW power - Use SMOOTH graphics, HIGH FPS, turn OFF shadows. This sensi is made higher to fix lag.<br>' : 'Use SMOOTH graphics + ULTRA FPS. This sensi is tuned for your screen touch.<br>')+
+  (style==='rush' ? 'Best Guns: Desert Eagle + MP40. Drag UP lightly for one-tap headshot.' : style==='sniper' ? 'Best Guns: AWM + Woodpecker. Hold and drag slowly.' : 'Best Guns: MP40 + Woodpecker. Balanced for rush + long range.')+
+  `<br><b>DPI:</b> Set DPI to ${b.dpi===0?'default (iPhone)':b.dpi}. Do NOT go above 700 DPI.`;
+
+  window._last=`AIM WITH SENSI - ${device.toUpperCase()}\nGeneral: ${b.general}\nRed Dot: ${b.red}\n2x: ${b.x2}\n4x: ${b.x4}\nSniper: ${b.sniper}\nFree Look: ${b.freelook}\nDPI: ${b.dpi}`;
+  document.getElementById('result').scrollIntoView({behavior:'smooth'});
+}
+function copySensi(){ navigator.clipboard.writeText(window._last||'AIM WITH SENSI'); alert('Copied! Paste it in Free Fire ✅'); }
+</script>
+</body>
+</html>
